@@ -1,0 +1,55 @@
+[package]
+name = "crystalit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.45"
+directories = "6.0.0"
+image = "0.25.10"
+indexmap = "2.14.0"
+notify-debouncer-full = "0.7.0"
+regex = "1.12.4"
+serde_json = "1.0.151"
+tempfile = "3.27.0"
+thiserror = "2.0.18"
+walkdir = "2.5.0"
+zip = "8.6.0"
+
+[dependencies.serde]
+version = "1.0.229"
+features = ["derive"]
+
+[dependencies.windows]
+version = "0.62.2"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_System_Diagnostics",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Registry",
+    "Win32_System_WinRT",
+    "Win32_System_WinRT_Graphics_Capture",
+    "Win32_System_WinRT_Direct3D11",
+    "Win32_System_Threading",
+    "Win32_Security",
+    "Win32_Storage",
+    "Win32_Storage_FileSystem",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+    "Foundation",
+    "Graphics_Capture",
+    "Graphics_DirectX",
+    "Graphics_DirectX_Direct3D11",
+]
+
+[dependencies.xxhash-rust]
+version = "0.8.12"
+features = ["xxh3", "const_xxh3"]
+
+[dependencies.rusqlite]
+version = "0.40.1"
+features = ["bundled"]
